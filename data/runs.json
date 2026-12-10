@@ -1,5 +1,27 @@
 [
   {
+    "runId": "48521248546",
+    "runNumber": "19",
+    "timestamp": "2026-12-10T10:07:50.177Z",
+    "package": "gdc-cas",
+    "releaseMode": "snapshot",
+    "trigger": "schedule",
+    "actor": "dilipkumar2k6",
+    "status": "failure",
+    "version": "0.1.1-snapshot.060e290",
+    "tag": "-",
+    "commitSha": "060e290c3c691e59d5727fe16737ff5bd497333a",
+    "duration": "2m 40s",
+    "runUrl": "https://github.com/GoogleCloudPlatform/google-distributed-cloud-node/actions/runs/48521248546",
+    "stages": {
+      "authorize": "success",
+      "notes": "skipped",
+      "staging": "failure",
+      "publish": "skipped",
+      "verifyNpm": "skipped"
+    }
+  },
+  {
     "runId": "48277433270",
     "runNumber": "18",
     "timestamp": "2026-12-09T10:08:09.333Z",
